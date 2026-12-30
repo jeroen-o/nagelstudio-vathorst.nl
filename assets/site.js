@@ -264,13 +264,14 @@ openUitleg();
    ============================================================ */
 const deelUrl = (document.querySelector("link[rel=canonical]") || {}).href || location.origin + location.pathname;
 const deelTekst = document.title;
+const deelOmschrijving = (document.querySelector("meta[name=description]") || {}).content || "";
 const eu = encodeURIComponent;
 const DEEL = [
-  {id:"whatsapp", naam:"WhatsApp", href:"https://wa.me/?text=" + eu(deelTekst + " " + deelUrl)},
+  {id:"whatsapp", naam:"WhatsApp", href:"https://wa.me/?text=" + eu(deelTekst + "\n" + deelOmschrijving + "\n" + deelUrl)},
   {id:"linkedin", naam:"LinkedIn", href:"https://www.linkedin.com/sharing/share-offsite/?url=" + eu(deelUrl)},
   {id:"facebook", naam:"Facebook", href:"https://www.facebook.com/sharer/sharer.php?u=" + eu(deelUrl)},
   {id:"instagram", naam:"Instagram", href:"#"},
-  {id:"email", naam:"E-mail", href:"mailto:?subject=" + eu(deelTekst) + "&body=" + eu(deelTekst + "\r\n" + deelUrl)}
+  {id:"email", naam:"E-mail", href:"mailto:?subject=" + eu(deelTekst) + "&body=" + eu(deelOmschrijving + "\r\n\r\n" + deelUrl)}
 ];
 const deel = document.createElement("section");
 deel.className = "deel";
@@ -282,7 +283,7 @@ deel.querySelector("[data-deel=instagram]").addEventListener("click", async e =>
   e.preventDefault();
   const melding = deel.querySelector(".deel__melding");
   if (navigator.share) {
-    try { await navigator.share({title: deelTekst, text: deelTekst, url: deelUrl}); return; } catch (err) { if (err && err.name === "AbortError") return; }
+    try { await navigator.share({title: deelTekst, text: deelOmschrijving, url: deelUrl}); return; } catch (err) { if (err && err.name === "AbortError") return; }
   }
   try { await navigator.clipboard.writeText(deelUrl); }
   catch (err) { const t = document.createElement("textarea"); t.value = deelUrl; document.body.appendChild(t); t.select(); document.execCommand("copy"); t.remove(); }
