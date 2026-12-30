@@ -6,7 +6,6 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://nagelstudio-vathorst.nl/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nagelstudio-vathorst.nl/en/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nagelstudio-vathorst.nl/tr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nagelstudio-vathorst.nl/"/>
   </url>
   <url>
     <loc>https://nagelstudio-vathorst.nl/en/</loc>
@@ -14,7 +13,6 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://nagelstudio-vathorst.nl/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nagelstudio-vathorst.nl/en/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nagelstudio-vathorst.nl/tr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nagelstudio-vathorst.nl/"/>
   </url>
   <url>
     <loc>https://nagelstudio-vathorst.nl/tr/</loc>
@@ -22,6 +20,5 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://nagelstudio-vathorst.nl/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nagelstudio-vathorst.nl/en/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nagelstudio-vathorst.nl/tr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nagelstudio-vathorst.nl/"/>
   </url>
 </urlset>
