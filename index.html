@@ -234,6 +234,16 @@ h2{font-size:clamp(36px,4.6vw,56px)}
   .afspraak__rij,.afspraak__knoppen{grid-template-columns:1fr}
 }
 
+/* Delen */
+.deel{background:var(--wit);padding:44px 0;border-top:1px solid #efe6d6}
+.deel__in{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:16px 28px}
+.deel__titel{font-family:var(--serif);font-size:24px;color:var(--petrol)}
+.deel__knoppen{display:flex;gap:12px}
+.deel__knoppen a{display:block;width:44px;height:44px;border-radius:10px;overflow:hidden;transition:translate .2s,box-shadow .2s}
+.deel__knoppen a:hover{translate:0 -3px;box-shadow:0 6px 14px rgba(5,53,67,.2)}
+.deel__knoppen img{width:44px;height:44px}
+.deel__melding{flex-basis:100%;text-align:center;margin:0;font-size:15px;color:var(--petrol)}
+
 /* Footer */
 .voet{background:var(--petrol);color:#fff;padding:90px 0 26px;font-size:15px}
 .voet__grid{display:grid;grid-template-columns:1.3fr 1fr 1.1fr;gap:60px}

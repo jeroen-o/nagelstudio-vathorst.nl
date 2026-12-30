@@ -86,13 +86,22 @@ const DATA = {
 
 const TEKST = {
   "nl": {
-    "lees_meer": "Lees meer"
+    "lees_meer": "Lees meer",
+    "deel": "Deel deze pagina",
+    "deel_via": "Deel via",
+    "gekopieerd": "Link gekopieerd. Plak hem in je Instagram-bericht of -story."
   },
   "en": {
-    "lees_meer": "Read more"
+    "lees_meer": "Read more",
+    "deel": "Share this page",
+    "deel_via": "Share via",
+    "gekopieerd": "Link copied. Paste it into your Instagram message or story."
   },
   "tr": {
-    "lees_meer": "Devamını oku"
+    "lees_meer": "Devamını oku",
+    "deel": "Bu sayfayı paylaş",
+    "deel_via": "Şununla paylaş:",
+    "gekopieerd": "Bağlantı kopyalandı. Instagram mesajınıza veya hikâyenize yapıştırın."
   }
 };
 /* ============================================================ */
@@ -247,6 +256,38 @@ function openUitleg() {
 addEventListener("hashchange", openUitleg);
 document.addEventListener("click", e => { const a = e.target.closest("a.kaart__meer"); if (a && location.hash === a.getAttribute("href")) openUitleg(); });
 openUitleg();
+
+/* ============================================================
+   DELEN: balk boven de footer om de pagina te delen.
+   Instagram heeft geen deel-link voor websites: daar opent het
+   deelmenu van de telefoon, of wordt de link gekopieerd.
+   ============================================================ */
+const deelUrl = (document.querySelector("link[rel=canonical]") || {}).href || location.origin + location.pathname;
+const deelTekst = document.title;
+const eu = encodeURIComponent;
+const DEEL = [
+  {id:"whatsapp", naam:"WhatsApp", href:"https://wa.me/?text=" + eu(deelTekst + " " + deelUrl)},
+  {id:"linkedin", naam:"LinkedIn", href:"https://www.linkedin.com/sharing/share-offsite/?url=" + eu(deelUrl)},
+  {id:"facebook", naam:"Facebook", href:"https://www.facebook.com/sharer/sharer.php?u=" + eu(deelUrl)},
+  {id:"instagram", naam:"Instagram", href:"#"},
+  {id:"email", naam:"E-mail", href:"mailto:?subject=" + eu(deelTekst) + "&body=" + eu(deelTekst + "\r\n" + deelUrl)}
+];
+const deel = document.createElement("section");
+deel.className = "deel";
+deel.setAttribute("aria-label", ui("deel"));
+deel.innerHTML = `<div class="wrap deel__in"><span class="deel__titel">${esc(ui("deel"))}</span><div class="deel__knoppen">${DEEL.map(d =>
+  `<a href="${esc(d.href)}" data-deel="${d.id}" ${d.id === "email" || d.id === "instagram" ? "" : 'target="_blank" rel="noopener"'} aria-label="${esc(ui("deel_via"))} ${d.naam}" title="${d.naam}"><img src="${BASIS}deel/${d.id}.png" alt="${d.naam}" width="44" height="44" loading="lazy"></a>`).join("")}</div><p class="deel__melding" role="status" hidden></p></div>`;
+document.querySelector("footer.voet").before(deel);
+deel.querySelector("[data-deel=instagram]").addEventListener("click", async e => {
+  e.preventDefault();
+  const melding = deel.querySelector(".deel__melding");
+  if (navigator.share) {
+    try { await navigator.share({title: deelTekst, text: deelTekst, url: deelUrl}); return; } catch (err) { if (err && err.name === "AbortError") return; }
+  }
+  try { await navigator.clipboard.writeText(deelUrl); }
+  catch (err) { const t = document.createElement("textarea"); t.value = deelUrl; document.body.appendChild(t); t.select(); document.execCommand("copy"); t.remove(); }
+  melding.textContent = ui("gekopieerd"); melding.hidden = false;
+});
 
 const kop = document.getElementById("kop"), nav = document.getElementById("nav"), burger = document.getElementById("burger");
 addEventListener("scroll", () => kop.classList.toggle("schaduw", scrollY > 10), {passive:true});
