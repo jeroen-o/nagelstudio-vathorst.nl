@@ -92,7 +92,7 @@ h1{font-size:clamp(40px,7vw,78px);max-width:13ch;margin:14px 0 20px;text-wrap:ba
 .btn:hover{background:var(--koraal-d);translate:0 -2px}
 .btn--lijn{background:transparent;color:var(--inkt);border:1.5px solid var(--inkt)}
 .btn--lijn:hover{background:var(--inkt);color:#fff}
-.lijst{padding:80px 0}
+.lijst{padding:30px 0 80px}
 .lijst p.sub{color:var(--grijs);margin:12px 0 36px;max-width:640px}
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
 .studio{background:var(--wit);border:1px solid var(--lijn);border-radius:18px;padding:24px 24px 22px;display:flex;flex-direction:column;transition:border-color .2s,box-shadow .2s}
@@ -147,6 +147,27 @@ details p{margin:0 0 18px}
   .top h3{font-size:28px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.kruimel{font-size:14px;color:var(--grijs);margin-bottom:6px}
+.kruimel a{text-underline-offset:3px}
+.hero--klein{padding:48px 0 44px}
+.hero--klein h1{max-width:16ch;font-size:clamp(38px,6vw,66px)}
+.uitleg{background:var(--wit);border-top:1px solid var(--lijn);border-bottom:1px solid var(--lijn);padding:64px 0}
+.uitleg__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+.uitleg h2{font-size:26px;margin-bottom:10px}
+.uitleg p{margin:0;color:var(--grijs)}
+.studio .label{position:static;align-self:flex-start;margin-bottom:10px}
+.beh{padding:64px 0}
+.beh--blos{background:var(--blos)}
+.beh__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+.tegel{display:flex;align-items:center;justify-content:space-between;gap:12px;text-decoration:none;background:var(--wit);border:1px solid var(--lijn);border-radius:16px;padding:18px 20px;transition:border-color .2s,translate .2s}
+.tegel:hover{border-color:var(--koraal);translate:0 -2px}
+.tegel b{font-family:var(--serif);font-weight:400;font-size:23px;display:block;line-height:1.15;color:var(--inkt)}
+.tegel span{font-size:14px;color:var(--grijs)}
+.tegel i{font-style:normal;font-size:22px;color:var(--koraal)}
+.beh p.sub{color:var(--grijs);margin:12px 0 0;max-width:640px}
+@media (max-width:900px){.uitleg__grid{grid-template-columns:1fr;gap:26px}.beh__grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.beh__grid{grid-template-columns:1fr}.uitleg,.beh{padding:48px 0}}
 </style>
 </head>
 <body>
@@ -186,6 +207,11 @@ details p{margin:0 0 18px}
         <a class="btn" href="https://zelihabeauty.nl/" target="_blank" rel="noopener">Visit zelihabeauty.nl</a>
       </article>
   </div>
+</div></section>
+<section class="beh" id="behandelingen"><div class="wrap">
+  <h2>Browse by treatment</h2>
+  <p class="sub">Read what a treatment involves and which studios in Vathorst offer it.</p>
+  <div class="beh__grid"><a class="tegel" href="gel-polish/"><span><b>Gel polish</b><span>5 studios</span></span><i aria-hidden="true">&rarr;</i></a><a class="tegel" href="biab/"><span><b>BIAB</b><span>5 studios</span></span><i aria-hidden="true">&rarr;</i></a><a class="tegel" href="gel-nails/"><span><b>Gel nails</b><span>4 studios</span></span><i aria-hidden="true">&rarr;</i></a><a class="tegel" href="acrylic-nails/"><span><b>Acrylic nails</b><span>3 studios</span></span><i aria-hidden="true">&rarr;</i></a><a class="tegel" href="nail-art/"><span><b>Nail Art</b><span>2 studios</span></span><i aria-hidden="true">&rarr;</i></a><a class="tegel" href="manicure/"><span><b>Manicure</b><span>3 studios</span></span><i aria-hidden="true">&rarr;</i></a></div>
 </div></section>
 <section class="lijst" id="studios"><div class="wrap">
   <h2>All nail studios</h2>
