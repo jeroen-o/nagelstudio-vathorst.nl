@@ -10,7 +10,7 @@
 <meta property="og:description" content="Verzorgde nagels in Amersfoort Vathorst. Onderdeel van Zeliha Beauty.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://nagelstudio-vathorst.nl/">
-<meta property="og:image" content="https://nagelstudio-vathorst.nl/assets/salon.jpg">
+<meta property="og:image" content="https://nagelstudio-vathorst.nl/assets/hero.jpg">
 <link rel="icon" href="assets/logo.png">
 <link rel="preload" href="assets/fonts/amiri-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -74,7 +74,7 @@ h2{font-size:clamp(36px,4.6vw,56px)}
 
 /* Hero */
 .hero{position:relative;min-height:min(820px,calc(100vh - 96px));display:flex;align-items:center;color:var(--creme);overflow:hidden;background:#3a3838}
-.hero__bg{position:absolute;inset:0;background:url(assets/salon.jpg) center 62%/cover}
+.hero__bg{position:absolute;inset:0;background:url(assets/hero.jpg) center 55%/cover}
 .hero__bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(28,26,26,.82),rgba(28,26,26,.55) 60%,rgba(28,26,26,.4))}
 .hero .wrap{position:relative;padding:96px 0}
 .hero__sub{font-size:15px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:18px;color:var(--creme);opacity:.9}
@@ -82,9 +82,9 @@ h2{font-size:clamp(36px,4.6vw,56px)}
 .hero p{max-width:620px;font-size:18px;color:#fff;margin-bottom:38px}
 .hero__knoppen{display:flex;flex-wrap:wrap;gap:20px}
 .blad{position:absolute;pointer-events:none;color:var(--koper);opacity:.75}
-.blad svg{width:100%;height:auto;fill:none;stroke:currentColor;stroke-width:1.1}
-.hero .blad--l{left:-30px;bottom:140px;width:110px;rotate:-40deg}
-.hero .blad--r{right:7%;bottom:50px;width:70px;rotate:18deg}
+.blad img{width:100%;height:auto}
+.hero .blad--l{left:-20px;bottom:120px;width:120px}
+.hero .blad--r{right:7%;bottom:40px;width:70px}
 
 /* Over */
 .over{padding:110px 0 120px;position:relative;overflow:hidden}
@@ -95,7 +95,7 @@ h2{font-size:clamp(36px,4.6vw,56px)}
 .over p{font-weight:300;font-size:16.5px}
 .over h2{margin-bottom:28px}
 .over .btn{margin-top:26px}
-.over .blad{right:3%;bottom:20px;width:110px;rotate:10deg}
+.over .blad{right:3%;bottom:10px;width:100px}
 
 /* Diensten */
 .diensten{padding:30px 0 110px}
@@ -103,14 +103,12 @@ h2{font-size:clamp(36px,4.6vw,56px)}
 .diensten__kop h2{max-width:13ch}
 .kaarten{display:grid;grid-template-columns:repeat(3,1fr);gap:70px 30px}
 .kaart{position:relative;padding-bottom:40px}
-.kaart__beeld{aspect-ratio:36/38;display:grid;place-items:center;overflow:hidden}
-.kaart__beeld svg{width:62%;margin-bottom:22%;transition:scale .5s}
-.kaart:hover .kaart__beeld svg{scale:1.06}
-.kaart__tekst{position:relative;background:var(--wit);margin:-46% 40px 0;padding:38px 22px 10px;text-align:center}
+.kaart__beeld{aspect-ratio:36/50;overflow:hidden;background:var(--rose)}
+.kaart__beeld img{width:100%;height:100%;object-fit:cover;transition:scale .6s}
+.kaart:hover .kaart__beeld img{scale:1.05}
+.kaart__tekst{position:relative;background:var(--wit);margin:-75% 40px 0;min-height:240px;padding:38px 22px 10px;text-align:center}
 .kaart h3{font-size:28px;margin-bottom:14px}
 .kaart p{font-weight:300;font-size:15.5px;margin:0}
-.t1{background:var(--rose)} .t2{background:var(--petrol)} .t3{background:var(--zand)}
-.t4{background:#D9A98E} .t5{background:var(--creme)} .t6{background:#2C5562}
 
 /* CTA */
 .cta{padding:20px 0 120px}
@@ -217,9 +215,6 @@ h2{font-size:clamp(36px,4.6vw,56px)}
 <a class="skip" href="#inhoud">Naar de inhoud</a>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="blad" viewBox="0 0 60 150">
-    <path d="M30 148C28 110 30 70 32 40M32 40C18 60 8 92 22 120c4 8 8 14 8 20M32 40c16 22 22 50 10 78-4 9-10 16-12 24M32 40C34 26 40 12 50 2"/>
-  </symbol>
   <symbol id="fb" viewBox="0 0 320 512"><path d="M279 288l14-93h-89v-60c0-25 12-50 52-50h41V6S260 0 225 0c-73 0-121 44-121 125v70H23v93h81v224h100V288z"/></symbol>
   <symbol id="ig" viewBox="0 0 448 512"><path d="M224 141c-64 0-115 51-115 115s51 115 115 115 115-51 115-115-51-115-115-115zm0 190c-41 0-75-34-75-75s34-75 75-75 75 34 75 75-34 75-75 75zm146-194c0 15-12 27-27 27s-27-12-27-27 12-27 27-27 27 12 27 27zm76 27c-2-36-10-68-36-94s-58-34-94-36c-37-2-148-2-185 0-36 2-68 10-94 36S3 128 1 164c-2 37-2 148 0 185 2 36 10 68 36 94s58 34 94 36c37 2 148 2 185 0 36-2 68-10 94-36s34-58 36-94c2-37 2-148 0-185zm-48 225c-8 20-23 35-43 43-30 12-100 9-133 9s-103 3-133-9c-20-8-35-23-43-43-12-30-9-100-9-133s-3-103 9-133c8-20 23-35 43-43 30-12 100-9 133-9s103-3 133 9c20 8 35 23 43 43 12 30 9 100 9 133s3 103-9 133z"/></symbol>
 </svg>
@@ -247,9 +242,9 @@ h2{font-size:clamp(36px,4.6vw,56px)}
 
 <main id="inhoud">
 <section class="hero" id="top">
-  <div class="hero__bg" role="img" aria-label="De salon van Zeliha Beauty"></div>
-  <span class="blad blad--l"><svg viewBox="0 0 60 150"><use href="#blad"/></svg></span>
-  <span class="blad blad--r"><svg viewBox="0 0 60 150"><use href="#blad"/></svg></span>
+  <div class="hero__bg" role="img" aria-label="Manicure in de nagelstudio"></div>
+  <span class="blad blad--l"><img src="assets/blad-1.png" alt=""></span>
+  <span class="blad blad--r"><img src="assets/blad-2.png" alt=""></span>
   <div class="wrap">
     <div class="hero__sub">Onderdeel van Zeliha Beauty</div>
     <h1>Nagelstudio Vathorst</h1>
@@ -262,11 +257,11 @@ h2{font-size:clamp(36px,4.6vw,56px)}
 </section>
 
 <section class="over" id="over">
-  <span class="blad"><svg viewBox="0 0 60 150"><use href="#blad"/></svg></span>
+  <span class="blad"><img src="assets/blad-3.png" alt="" loading="lazy"></span>
   <div class="wrap over__grid">
     <div class="over__fotos in">
       <img class="f1" src="assets/zeliha.jpg" alt="Zeliha aan het werk in de salon" loading="lazy" width="1400" height="2100">
-      <img class="f2" src="assets/salon.jpg" alt="Behandelruimte van Zeliha Beauty" loading="lazy" width="1400" height="2100">
+      <img class="f2" src="assets/nagellak.jpg" alt="Verzorgde nagels met French manicure" loading="lazy" width="900" height="900">
     </div>
     <div class="in">
       <span class="label">Over ons</span>
@@ -410,12 +405,12 @@ h2{font-size:clamp(36px,4.6vw,56px)}
 const BOEKEN_URL = "https://widget.treatwell.nl/salon/509117/menu/";
 
 const BEHANDELINGEN = [
-  {naam:"Gellak", tint:"t1", icoon:"hand", tekst:"Wekenlang glanzende nagels zonder beschadigingen. Gellak wordt dun op je eigen nagel aangebracht en is direct droog."},
-  {naam:"BIAB", tint:"t2", icoon:"druppel", tekst:"Builder in a Bottle geeft je natuurlijke nagel extra stevigheid, zodat je eigen nagels mooi kunnen groeien."},
-  {naam:"Gelnagels", tint:"t3", icoon:"nagels", tekst:"Een verlenging of versteviging met gel, in de vorm en lengte die bij jou past. Soepel, sterk en natuurlijk."},
-  {naam:"Acrylnagels", tint:"t4", icoon:"vormen", tekst:"Stevige, strakke nagels met een lange houdbaarheid. Ideaal als je van lengte en een uitgesproken vorm houdt."},
-  {naam:"Nail Art", tint:"t5", icoon:"art", tekst:"Van een subtiele French of babyboomer tot een uniek ontwerp met steentjes, chrome of handgeschilderde details."},
-  {naam:"Manicure", tint:"t6", icoon:"vijl", tekst:"Vijlen, nagelriemen verzorgen en een voedende afwerking voor zachte handen en gezonde, verzorgde nagels."}
+  {naam:"Gellak", foto:"gellak.jpg", tekst:"Wekenlang glanzende nagels zonder beschadigingen. Gellak wordt dun op je eigen nagel aangebracht en is direct droog."},
+  {naam:"BIAB", foto:"biab.jpg", tekst:"Builder in a Bottle geeft je natuurlijke nagel extra stevigheid, zodat je eigen nagels mooi kunnen groeien."},
+  {naam:"Gelnagels", foto:"gelnagels.jpg", tekst:"Een verlenging of versteviging met gel, in de vorm en lengte die bij jou past. Soepel, sterk en natuurlijk."},
+  {naam:"Acrylnagels", foto:"acryl.jpg", tekst:"Stevige, strakke nagels met een lange houdbaarheid. Ideaal als je van lengte en een uitgesproken vorm houdt."},
+  {naam:"Nail Art", foto:"nailart.jpg", tekst:"Van een subtiele French of babyboomer tot een uniek ontwerp met steentjes, chrome of handgeschilderde details."},
+  {naam:"Manicure", foto:"manicure.jpg", tekst:"Vijlen, nagelriemen verzorgen en een voedende afwerking voor zachte handen en gezonde, verzorgde nagels."}
 ];
 
 const TARIEVEN = [
@@ -448,16 +443,6 @@ const TARIEVEN = [
 ];
 /* ============================================================ */
 
-const ICONEN = {
-  hand:'<path d="M38 96V52a6 6 0 0 1 12 0v30M50 82V40a6 6 0 0 1 12 0v40M62 80V46a6 6 0 0 1 12 0v40M38 80l-9-9a6 6 0 0 0-9 8l18 24c5 7 12 11 21 11h4c12 0 19-9 19-21V62a6 6 0 0 0-12 0"/><path d="M41 52c0-4 6-4 6 0v6h-6zM53 40c0-4 6-4 6 0v6h-6zM65 46c0-4 6-4 6 0v6h-6z" fill="currentColor" stroke="none" opacity=".55"/>',
-  druppel:'<rect x="44" y="52" width="32" height="54" rx="6"/><path d="M52 52V34h16v18M56 34V14h8v20"/><path d="M52 74h16M52 84h10"/>',
-  nagels:'<path d="M22 100V56c0-14 20-14 20 0v44zM50 100V40c0-14 20-14 20 0v60zM78 100V56c0-14 20-14 20 0v44z"/><path d="M22 88h20M50 88h20M78 88h20"/>',
-  vormen:'<path d="M18 100V58l10-22 10 22v42zM50 100V44h20v56zM82 100V56c0-26 20-26 20 0v44z"/><path d="M18 90h20M50 90h20M82 90h20"/>',
-  art:'<path d="M40 104V44c0-26 40-26 40 0v60z"/><path d="M40 60c14-10 26-10 40 0"/><circle cx="60" cy="78" r="3"/><circle cx="50" cy="90" r="1.6"/><circle cx="70" cy="90" r="1.6"/><path d="M92 20v12M86 26h12M24 28v8M20 32h8"/>',
-  vijl:'<rect x="52" y="10" width="16" height="100" rx="8" transform="rotate(32 60 60)"/><path d="M40 78l28-44M46 82l28-44" opacity=".6"/>'
-};
-const DONKER = {t2:1,t6:1};
-
 const euro = p => p == null ? "op aanvraag"
   : "\u20AC\u00A0" + (Number.isInteger(p) ? p.toLocaleString("nl-NL") + ",-"
   : p.toLocaleString("nl-NL",{minimumFractionDigits:2,maximumFractionDigits:2}));
@@ -465,9 +450,7 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":
 
 document.getElementById("kaarten").innerHTML = BEHANDELINGEN.map(b => `
   <article class="kaart in">
-    <div class="kaart__beeld ${b.tint}">
-      <svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="color:${DONKER[b.tint]?"#FDF5E6":"#053543"}" aria-hidden="true">${ICONEN[b.icoon]||""}</svg>
-    </div>
+    <div class="kaart__beeld"><img src="assets/${b.foto}" alt="${esc(b.naam)}" loading="lazy" width="800" height="800"></div>
     <div class="kaart__tekst"><h3>${esc(b.naam)}</h3><p>${esc(b.tekst)}</p></div>
   </article>`).join("");
 
